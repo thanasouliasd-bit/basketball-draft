@@ -13,8 +13,7 @@ if "initialized" not in st.session_state:
 
 # Λίστα παικτών (Εδώ μπορείς να προσθέσεις όσους παίκτες θες από τους 400)
 DATABASE = {
-    "NBA": [
-        # PG (40)
+    "NBA":[# PG (40)
         {"name": "Steph Curry", "pos": "PG"}, {"name": "Luka Doncic", "pos": "PG"}, {"name": "Shai Gilgeous-Alexander", "pos": "PG"}, {"name": "Trae Young", "pos": "PG"}, {"name": "Ja Morant", "pos": "PG"},
         {"name": "Tyrese Haliburton", "pos": "PG"}, {"name": "De'Aaron Fox", "pos": "PG"}, {"name": "Jalen Brunson", "pos": "PG"}, {"name": "Damian Lillard", "pos": "PG"}, {"name": "Kyrie Irving", "pos": "PG"},
         {"name": "Darius Garland", "pos": "PG"}, {"name": "Cade Cunningham", "pos": "PG"}, {"name": "LaMelo Ball", "pos": "PG"}, {"name": "Scoot Henderson", "pos": "PG"}, {"name": "Fred VanVleet", "pos": "PG"},
