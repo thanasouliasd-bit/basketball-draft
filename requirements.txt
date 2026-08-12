@@ -1,7 +1,2 @@
-<<<<<<< HEAD
-streamlit 
-pandas 
-=======
-streamlit 
-pandas 
->>>>>>> ac7bf7aef42397cb022a631980677391735a33b7
+streamlit
+pandas
